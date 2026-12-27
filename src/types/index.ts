@@ -7,7 +7,7 @@ export interface Destination {
   name: string;
   region: string; // dipakai untuk filter di halaman utama & planner
   description: string;
-  image: string; // boleh '' -> tampil latar warna `tint` (lihat CityImage)
+  image: string; // boleh '' -> tampil latar warna tint (lihat CityImage)
   tint: string; // warna cadangan kalau gambar kosong / gagal dimuat
 }
 
